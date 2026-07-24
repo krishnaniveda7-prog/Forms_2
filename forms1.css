@@ -1,0 +1,79 @@
+body {   
+  
+    display: flex;
+     justify-content: center;
+      padding: 40px 20px;
+       margin: 0; }
+.form-container { 
+    
+     padding: 40px; 
+     border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+       width: 100%; 
+       max-width: 600px; }
+
+h2 { text-align: center; 
+    color: #2c3e50; 
+    margin-top: 0;
+     margin-bottom: 30px; 
+     font-size: 28px; }
+
+fieldset { border: 1px solid #e2e8f0; 
+    padding: 20px;
+     margin-bottom: 25px; 
+     border-radius: 8px; }
+
+legend { 
+    font-weight: 600; 
+    color: #4a5568;
+     padding: 0 10px; 
+     font-size: 14px; 
+     text-transform: uppercase; 
+     letter-spacing: 0.5px; }
+
+input[type="text"], 
+input[type="email"], 
+input[type="tel"],
+ input[type="date"], 
+ input[type="number"], 
+ select { width: 100%; 
+    padding: 12px; 
+    margin: 10px 0;
+     border: 1px solid #cbd5e1;
+      border-radius: 6px;
+       box-sizing: border-box;
+        font-size: 15px;
+         transition: border-color 0.2s; }
+input:focus, select:focus { 
+    border-color: #3b82f6;
+     outline: none; }
+.radio-group { 
+    margin: 15px 0 5px 0; color: #4a5568; 
+    font-size: 15px; }
+.radio-group label {
+     margin-right: 15px; 
+     cursor: pointer; }
+.file-upload {
+     margin-top: 15px;
+     color: #4a5568; font-size: 14px; }
+.file-upload label {
+     display: block;
+      margin-bottom: 5px; 
+      font-weight: 500; }
+
+input[type="file"]
+ { border: none; padding: 0; }
+
+button { 
+    width: 100%;
+     padding: 14px;
+      background: #85c942; 
+      color: white;
+       border: none; 
+       border-radius: 6px;
+        cursor: pointer;
+         font-size: 16px; 
+         font-weight: 600;
+          margin-top: 10px; 
+          transition: background 0.2s; }
+button:hover { background: #71ac64; }
